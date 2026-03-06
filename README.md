@@ -1,3 +1,11 @@
-ทำการสร้าง frontend สำหรับ App
+# final
 
-# Banthita-suriya-6604101345-06-03-2026
+Project by **Arnada Keawprapun**
+Student ID: **6604101401**
+
+## Description
+This is the final project submission for the semester.
+
+## Deployment
+- Backend: https://final-gooo.onrender.com
+- Frontend: https://final-gooo.onrender.com (Netlify)

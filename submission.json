@@ -1,11 +1,11 @@
 {
-    "student_id": "6604101345",
-    "name": "Banthita Suriya",
-    "github_repo": "https://github.com/Ban20050305/Banthita-suriya-6604101345-06-03-2026.git",
-    "backend_base_url": "https://banthita-suriya-6604101345-06-03-2026.onrender.com",
-    "frontend_url": "https://banthita-suriya-6604101345-06-03-20.vercel.app/#/",
+    "student_id": "6604101401",
+    "name": "Arnada Keawprapun",
+    "github_repo": "https://github.com/ARKIMMY/final.git",
+    "backend_base_url": "https://final-gooo.onrender.com",
+    "frontend_url": "https://final-gooo.onrender.com",
     "api": {
-        "health": "https://banthita-suriya-6604101345-06-03-2026.onrender.com/api/health",
-        "tasks": "https://banthita-suriya-6604101345-06-03-2026.onrender.com/api/tasks"
+        "health": "https://final-gooo.onrender.com/api/health",
+        "tasks": "https://final-gooo.onrender.com/api/tasks"
     }
 }
